@@ -1,0 +1,26 @@
+# Build artifacts
+build/
+output/
+web/frontend/dist/
+
+# Backend temp files
+web/backend/uploads/
+web/backend/outputs/
+
+# Node modules
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/
